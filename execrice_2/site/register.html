@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ثبت‌نام</title>
+</head>
+<body>
+<nav><a href="index.html">معرفی دانشگاه</a> | <a href="register.html">ثبت‌نام</a> | <a href="about.html">درباره ما</a></nav>
+<h1>ثبت‌نام دانشجوی جدید</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+  <label>نام <input type="text" name="first_name" required></label>
+  <label>نام خانوادگی <input type="text" name="last_name" required></label>
+  <label>کد ملی <input type="text" name="national_id" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required></label>
+  <label>شماره موبایل <input type="tel" name="phone" pattern="09[0-9]{9}" placeholder="09123456789" required></label>
+  <label>تاریخ تولد <input type="date" name="birth_date" required></label>
+
+  <fieldset>
+    <legend>جنسیت</legend>
+    <label><input type="radio" name="gender" value="male" required> مرد</label>
+    <label><input type="radio" name="gender" value="female"> زن</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>رشته‌های مورد علاقه (فنی)</legend>
+    <label><input type="checkbox" name="majors" value="mechanical"> مهندسی مکانیک</label>
+    <label><input type="checkbox" name="majors" value="electrical"> مهندسی برق</label>
+    <label><input type="checkbox" name="majors" value="computer"> مهندسی کامپیوتر</label>
+    <label><input type="checkbox" name="majors" value="civil"> مهندسی عمران</label>
+    <label><input type="checkbox" name="majors" value="industrial"> مهندسی صنایع</label>
+    <label><input type="checkbox" name="majors" value="chemical"> مهندسی شیمی</label>
+    <label><input type="checkbox" name="majors" value="materials"> مهندسی مواد</label>
+  </fieldset>
+
+  <label>مدرک دیپلم <input type="file" name="diploma" accept=".pdf,.jpg,.jpeg,.png" required></label>
+
+  <button type="submit">ثبت‌نام</button>
+</form>
+</body>
+</html>
