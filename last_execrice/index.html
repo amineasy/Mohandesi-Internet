@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تمرین مهندسی اینترنت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+
+    <!-- تمرین ۱: ماشین حساب -->
+    <section class="card">
+      <h2>تمرین ۱: ماشین حساب</h2>
+      <div class="calc-row">
+        <input type="number" id="num1" placeholder="عدد اول">
+        <select id="op">
+          <option value="+">+</option>
+          <option value="-">−</option>
+          <option value="*">×</option>
+          <option value="/">÷</option>
+        </select>
+        <input type="number" id="num2" placeholder="عدد دوم">
+        <button class="btn" onclick="calculate()">=</button>
+      </div>
+      <div id="result" class="result"></div>
+    </section>
+
+    <!-- تمرین ۲: لیست کارها -->
+    <section class="card">
+      <h2>تمرین ۲: لیست کارها</h2>
+      <div class="todo-row">
+        <input type="text" id="taskInput" placeholder="کار جدید را بنویسید...">
+        <button class="btn" onclick="addTask()">+</button>
+      </div>
+      <ul id="list"></ul>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
